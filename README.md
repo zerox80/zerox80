@@ -1,7 +1,9 @@
 # zerox80
 
 Independent Security Researcher · Vulnerability Research & Open Source
+
 Full Time IT Infrastructure & Security Engineer
+
 
 [![CVEs](https://img.shields.io/badge/CVEs-12-111111?style=flat-square)](https://www.cve.org/)
 
