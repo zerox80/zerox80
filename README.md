@@ -1,7 +1,6 @@
 # zerox80
 
-Independent Security Researcher · Vulnerability Research & Open Source
-
+Independent Security Researcher · Vulnerability Research & Open Source  
 Full Time IT Infrastructure & Security Engineer
 
 
