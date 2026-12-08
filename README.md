@@ -19,6 +19,14 @@ IT Infrastructure & Security Engineer
 
 ---
 
+### Security Recognition
+
+| Organization | Recognition | Year |
+| :--- | :--- | :---: |
+| **Meta** | Bug Bounty Award ($525) | 2026 |
+
+---
+
 ### Focus
 
 - Network Protocols & Transport Security
