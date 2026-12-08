@@ -3,7 +3,7 @@
 Independent Security Researcher · Vulnerability Research & Open Source   
 IT Infrastructure & Security Engineer
 
-[![CVEs](https://img.shields.io/badge/CVEs-12-111111?style=flat-square)](https://www.cve.org/)
+[![CVEs](https://img.shields.io/badge/CVEs-13-111111?style=flat-square)](https://www.cve.org/)
 
 ---
 
@@ -15,6 +15,7 @@ IT Infrastructure & Security Engineer
 | **Mullvad** | [`CVE-2026-144412`](https://www.cve.org/CVERecord?id=CVE-2026-144412)<br>[`CVE-2026-145182`](https://www.cve.org/CVERecord?id=CVE-2026-145182)<br>[`CVE-2026-145183`](https://www.cve.org/CVERecord?id=CVE-2026-145183) | 3 |
 | **Quinn** | [`CVE-2026-145176`](https://www.cve.org/CVERecord?id=CVE-2026-145176)<br>[`CVE-2026-145181`](https://www.cve.org/CVERecord?id=CVE-2026-145181) | 2 |
 | **Internxt** | [`CVE-2026-145184`](https://www.cve.org/CVERecord?id=CVE-2026-145184)<br>[`CVE-2026-145185`](https://www.cve.org/CVERecord?id=CVE-2026-145185)<br>[`CVE-2026-145186`](https://www.cve.org/CVERecord?id=CVE-2026-145186)<br>[`CVE-2026-145187`](https://www.cve.org/CVERecord?id=CVE-2026-145187)<br>[`CVE-2026-145188`](https://www.cve.org/CVERecord?id=CVE-2026-145188) | 5 |
+| **OpenCloud / ownCloud (oCIS)** | [`CVE-2026-146406`](https://www.cve.org/CVERecord?id=CVE-2026-146406) | 1 |
 
 ---
 
