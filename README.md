@@ -23,7 +23,7 @@ IT Infrastructure & Security Engineer
 
 | Organization | Recognition | Year |
 | :--- | :--- | :---: |
-| **Meta** | Bug Bounty Award ($525) | 2026 |
+| **Meta** | Bug Bounty Award | 2026 |
 
 ---
 
