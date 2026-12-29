@@ -5,8 +5,9 @@ IT Infrastructure & Security Engineer
 
 [![CVEs](https://img.shields.io/badge/CVEs-14-111111?style=flat-square)](https://www.cve.org/)
 
-!<img width="773" height="209" alt="image" src="https://github.com/user-attachments/assets/72c7d4ae-031b-48ad-9ccf-a95a5e2f9ff2" />
-
+<!--
+<img width="773" height="209" alt="image" src="https://github.com/user-attachments/assets/72c7d4ae-031b-48ad-9ccf-a95a5e2f9ff2" />
+-->
 ---
 
 ### Published CVEs
