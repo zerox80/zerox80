@@ -28,7 +28,7 @@ IT Infrastructure & Security Engineer
 | Organization | Recognition | Year |
 | :--- | :--- | :---: |
 | **Meta** | Bug Bounty Award | 2026 |
-
+| **Microsoft MSRC ** | 2026 |
 ---
 
 ### Focus
